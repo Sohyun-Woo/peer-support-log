@@ -4,6 +4,15 @@
 
 > 정신건강 영역 동료지원가(Peer Support Specialist)가 하루 업무를 대화 형식으로 정리하면, AI가 표준 양식의 활동일지로 자동 변환해주는 웹 챗봇입니다.
 
+<br>
+
+## 🌐 데모 페이지
+
+### 👉 **[https://peer-support-log.streamlit.app](https://peer-support-log.streamlit.app)**
+
+위 링크를 클릭하면 즉시 챗봇과 대화를 시작하실 수 있습니다.
+사이드바에 OpenAI API Key를 입력한 후 사용해주세요.
+
 ---
 
 ## 🎯 프로젝트 배경
@@ -38,10 +47,6 @@ PeerLog AI는 **대화를 통해 자연스럽게 활동을 정리하고, 표준 
 ---
 
 ## 🚀 사용 방법
-
-### 온라인 데모
-
-> 🌐 [https://peer-support-log.streamlit.app](https://peer-support-log.streamlit.app) (배포 후 업데이트 예정)
 
 ### 로컬 실행
 
