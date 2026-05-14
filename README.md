@@ -1,2 +1,77 @@
-# peer-support-log
-A Conversational Chatbot for Automatically Generating Work Logs for Peer Support Workers
+# PeerLog AI
+
+**동료지원가를 위한 대화형 업무일지 자동 작성 어시스턴트**
+
+> 정신건강 영역 동료지원가(Peer Support Specialist)가 하루 업무를 대화 형식으로 정리하면, AI가 표준 양식의 활동일지로 자동 변환해주는 웹 챗봇입니다.
+
+---
+
+## 🎯 프로젝트 배경
+
+정신건강 현장의 동료지원가들은 자신의 회복 경험을 바탕으로 동료들의 회복을 돕는 중요한 인력입니다. 그러나 현장에서 다음과 같은 어려움이 보고됩니다.
+
+- **서류 작성 부담**: 활동일지, 상담일지 등 문서 작업에 대한 심리적·실질적 부담
+- **기록 누락**: 글쓰기 부담으로 인해 의미 있는 활동이 충분히 기록되지 못함
+- **성과 가시화의 어려움**: 동료지원가의 기여가 정량·정성적으로 드러나지 않음
+
+PeerLog AI는 **대화를 통해 자연스럽게 활동을 정리하고, 표준 양식의 일지로 자동 변환**함으로써 동료지원가의 실무 부담을 경감하고 활동의 가시성을 높이는 것을 목표로 합니다.
+
+---
+
+## 🔧 주요 기능
+
+1. **대화형 인터뷰**: 챗봇이 7가지 핵심 항목을 순차적으로 질문
+   - 대상자 정보, 활동 장소·시간, 주요 활동, 동료지원가 개입, 대상자 반응, 후속 계획, 슈퍼바이저 보고 사항
+2. **자유 구술 입력**: 사용자는 편하게 말하듯 답변
+3. **자동 문서화**: 대화 종료 시 표준 양식의 활동일지로 자동 변환
+4. **Word 다운로드**: `.docx` 파일로 즉시 저장 가능
+
+---
+
+## 🛠 기술 스택
+
+- **Python 3.11**
+- **Streamlit**: 웹 인터페이스
+- **OpenAI GPT-4o-mini**: 자연어 처리
+- **python-docx**: Word 파일 생성
+
+---
+
+## 🚀 사용 방법
+
+### 온라인 데모
+
+> 🌐 [https://peer-support-log.streamlit.app](https://peer-support-log.streamlit.app) (배포 후 업데이트 예정)
+
+### 로컬 실행
+
+```bash
+git clone https://github.com/Sohyun-Woo/peer-support-log.git
+cd peer-support-log
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+실행 후 사이드바에 OpenAI API Key를 입력하면 챗봇이 시작됩니다.
+
+---
+
+## 👤 개발자
+
+**우소현 (Sohyun Woo)**
+정신간호학 박사
+
+- **전문 분야**: 정신간호학, 지역사회 정신건강, 동료지원, 척도 개발(IRT/심리측정)
+- **임상 경력**: 용인정신병원 정신건강간호사 8년
+
+---
+
+## 📄 License
+
+MIT License
+
+---
+
+## 🙏 Acknowledgement
+
+정신건강 현장에서 매일 회복의 동반자가 되어주시는 모든 동료지원가 선생님들께 깊은 감사를 드립니다.

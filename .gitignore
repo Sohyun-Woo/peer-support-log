@@ -216,3 +216,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# PeerLog AI 프로젝트 추가 항목
+.env
+.streamlit/secrets.toml
+*.docx
+__pycache__/
+.DS_Store
